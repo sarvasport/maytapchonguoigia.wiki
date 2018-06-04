@@ -41,12 +41,15 @@ Các sản phẩm xe đạp tập thể dục cho người già của Pro Fitnes
 **Xe đạp tập thể dục Pro Fitness PF-07**
 
 Đây là mẫu xe đạp tập cho người già mới nhất hiện nay với nhiều ưu điểm vượt trội nhằm chăm sóc tốt nhất cho người già, tuy nhiên bên cạnh đó nó cũng tồn tại một số nhược điểm:
+
 Ưu điểm:
 
 ![Xe đạp tập thể dục Pro Fitness PF-07](https://bizweb.dktcdn.net/100/286/754/files/xe-dap-tap-the-duc-profitness-pf-07.jpg?v=1527052276994)
 
 PF-07 thiết kế ghế ngồi tựa lưng hỗ trợ tư thế ngồi cho người già, tay cầm đo nhịp tim và đai giữ chân ở bàn đạp tăng tính an toàn cho sức khỏe đối với những người già yếu. Khung thép chắc chắn với kiểu thiết kế X-Bike giúp nó chịu được tải trọng lớn, nhất là với người già hay bị béo phì. Truyền động êm ái với mức kháng lực nhẹ nhàng phù hợp thể trạng của người già, 8 cấp độ kháng lực giúp người cao tuổi nâng cao thể lực theo thời gian. Kích thước khá gọn gàng, dễ di chuyển cất đặt sau khi sử dụng. Các tính năng tập tạ tay, kéo dây, xoay eo giúp người già tập luyện sức khỏe toàn diện hơn.
+
 Nhược điểm
+
 Xe đạp tập Pro Fintess PF-07 có một nhược điểm nhỏ là hơi cao, nên việc lên xuống đối với người già là hơi khó. Tuy nhiên, nhược điểm này dễ khắc phục với các chốt thay đổi độ cao được thiết kế ở thân và yên xe.
 
 **Xe đạp tập thể dục BC-51013**
