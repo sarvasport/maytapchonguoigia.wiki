@@ -70,9 +70,11 @@ Mức độ tập luyện nặng - nhẹ được điều chỉnh bằng kháng 
 
 DUAL BIKE là loại máy tập thiết thực dành cho người cao tuổi già yếu và người tập phục hồi chức năng sau tai biến. Bằng thiết kế gọn nhẹ và sử dụng linh hoạt, Xe đạp tập Dual Bike giúp người già và người bị tai biến khó khăn trong việc đi lại tập luyện ngay tại giường hay trên một chiếc ghế ngồi hỗ trợ, vận động tăng cường cả tay và chân.
 
-![Xe đạp tập thể dục Dual bike](https://sarva.vn/image/catalog/san_pham/Xe-dap-tap-cho-nguoi-gia-dual-bike.jpg)
+![Xe đạp tập thể dục Dual Bike](https://sarva.vn/image/catalog/san_pham/Xe-dap-tap-cho-nguoi-gia-dual-bike.jpg)
 
-Xe đạp tập Dual Bike có 2 chu kỳ chuyển động: Chu kỳ xoay cánh tay và đạp chân. Sự chuyển động xoay tròn của bộ phận đạp chân và quay tay sẽ hỗ trợ cho cánh tay và chân hoạt động cùng lúc, nhờ đó mà quá trình máu được lưu thông dễ dàng hơn. 
+Xe chi tiết sản phẩm và giá [Tại đây](https://sarva.vn/xe-dap-tap-phuc-hoi-chuc-nang/xe-dap-tap-the-duc-dual-bike.html)
+
+**Xe đạp tập Dual Bike** có 2 chu kỳ chuyển động: Chu kỳ xoay cánh tay và đạp chân. Sự chuyển động xoay tròn của bộ phận đạp chân và quay tay sẽ hỗ trợ cho cánh tay và chân hoạt động cùng lúc, nhờ đó mà quá trình máu được lưu thông dễ dàng hơn. 
 Các nút điều chỉnh độ cao thấp, lực cản bộ phận tay cầm và bàn đạp là điều đặc biệt để chiếc máy tập thể dục Dual Bike phù hợp với thể trạng của mọi người
 + Có thể điều chỉnh kháng lực nặng nhẹ cho dụng cụ tập chân và tay. Các bài tập giúp giãn cơ đơn giản và nhẹ nhàng. 
 + Có các mức điều chỉnh độ cao của khung xe phù hợp với mọi đối tượng.
